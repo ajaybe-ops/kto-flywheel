@@ -275,7 +275,9 @@ flywheel = KTOFlywheel(
 An LLM judge or a human review queue can return `True`/`False` directly. The
 rest of the loop is unchanged. If a round produces only one class, the
 flywheel adds fresh, independently labelled anchors from a disjoint pool
-(`make_missing_class_anchors`) rather than synthesising pairs.
+(`make_missing_class_anchors`) rather than synthesising pairs. See
+[`examples/custom_labeler.py`](examples/custom_labeler.py) for a complete
+wiring template.
 
 To train one round on your own data:
 
@@ -317,6 +319,8 @@ kto/
 tests/
   test_kto.py      Loss algebra, constraints, reference freezing, batching
   test_flywheel.py Data hygiene, label strictness, generation smoke test
+examples/
+  custom_labeler.py Wiring template for human or LLM binary feedback
 docs/
   RESULTS.md       Recorded demo run and round-by-round data
   results/         Machine-readable demo summary
@@ -342,8 +346,15 @@ enforcement, and a generation smoke test.
 Lint and format checks use Ruff:
 
 ```powershell
-ruff check kto tests
-ruff format --check kto tests
+ruff check kto tests examples
+ruff format --check kto tests examples
+```
+
+Optional git hooks:
+
+```powershell
+pip install pre-commit
+pre-commit install
 ```
 
 CI runs those checks on Python 3.10, 3.11, and 3.12, plus a full demo smoke test.

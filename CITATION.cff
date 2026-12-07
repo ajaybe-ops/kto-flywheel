@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: KTO Alignment Flywheel
+message: >-
+  If you use this software, please cite it using the metadata below.
+type: software
+license: MIT
+repository-code: https://github.com/ajaybe-ops/kto-flywheel
+url: https://github.com/ajaybe-ops/kto-flywheel
+version: 1.0.0
+date-released: 2026-12-07
+authors:
+  - name: AJAY KRISHNA
+keywords:
+  - kto
+  - kahneman-tversky optimization
+  - alignment
+  - large language models
+  - binary feedback
+  - preference optimization
+abstract: >-
+  A from-scratch implementation of Kahneman-Tversky Optimization with an
+  iterative binary-feedback flywheel. It uses no TRL trainer, no DPO/IP0
+  pairwise loss, and no reward model.
