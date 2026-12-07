@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" role="img" aria-labelledby="chart-title chart-desc">
+  <title id="chart-title">Held-out implicit preference accuracy by flywheel round</title>
+  <desc id="chart-desc">Accuracy rises from 0.650 after SFT to 0.845 after four KTO rounds: 0.650, 0.775, 0.795, 0.825, 0.845.</desc>
+  <style>
+    .grid { stroke: #e2e8f0; stroke-width: 1; }
+    .axis { stroke: #cbd5e1; stroke-width: 1; }
+    .curve { fill: none; stroke: #2563eb; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    .dot { fill: #2563eb; stroke: #ffffff; stroke-width: 2; }
+    .label { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 13px; fill: #475569; }
+    .value { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 13px; font-weight: 600; fill: #1e293b; }
+    .title { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 14px; font-weight: 600; fill: #0f172a; }
+  </style>
+
+  <rect width="720" height="320" fill="#ffffff"/>
+  <text x="56" y="18" class="title">Held-out implicit preference accuracy</text>
+
+  <!-- horizontal gridlines: 0.60 to 0.90 -->
+  <line class="grid" x1="56" y1="272" x2="696" y2="272"/>
+  <line class="grid" x1="56" y1="190.7" x2="696" y2="190.7"/>
+  <line class="grid" x1="56" y1="109.3" x2="696" y2="109.3"/>
+  <line class="grid" x1="56" y1="28" x2="696" y2="28"/>
+
+  <text x="44" y="276" text-anchor="end" class="label">0.60</text>
+  <text x="44" y="195" text-anchor="end" class="label">0.70</text>
+  <text x="44" y="113" text-anchor="end" class="label">0.80</text>
+  <text x="44" y="32" text-anchor="end" class="label">0.90</text>
+
+  <!-- axes -->
+  <line class="axis" x1="56" y1="28" x2="56" y2="272"/>
+  <line class="axis" x1="56" y1="272" x2="696" y2="272"/>
+
+  <!-- trajectory -->
+  <polyline class="curve" points="56,231.3 216,129.7 376,113.4 536,89.0 696,72.7"/>
+
+  <circle class="dot" cx="56" cy="231.3" r="5"/>
+  <circle class="dot" cx="216" cy="129.7" r="5"/>
+  <circle class="dot" cx="376" cy="113.4" r="5"/>
+  <circle class="dot" cx="536" cy="89.0" r="5"/>
+  <circle class="dot" cx="696" cy="72.7" r="5"/>
+
+  <text x="56" y="220" text-anchor="middle" class="value">0.650</text>
+  <text x="216" y="118" text-anchor="middle" class="value">0.775</text>
+  <text x="376" y="102" text-anchor="middle" class="value">0.795</text>
+  <text x="536" y="78" text-anchor="middle" class="value">0.825</text>
+  <text x="696" y="61" text-anchor="middle" class="value">0.845</text>
+
+  <text x="56" y="294" text-anchor="middle" class="label">SFT</text>
+  <text x="216" y="294" text-anchor="middle" class="label">Round 1</text>
+  <text x="376" y="294" text-anchor="middle" class="label">Round 2</text>
+  <text x="536" y="294" text-anchor="middle" class="label">Round 3</text>
+  <text x="696" y="294" text-anchor="middle" class="label">Round 4</text>
+</svg>
