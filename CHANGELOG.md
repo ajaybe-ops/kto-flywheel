@@ -4,7 +4,7 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses
 semantic versioning.
 
-## [Unreleased]
+## [1.0.1] - 2026-12-07
 
 ### Added
 
@@ -13,6 +13,12 @@ semantic versioning.
 - `CITATION.cff` metadata.
 - Architecture diagram alongside the measured accuracy chart.
 - `py.typed` marker for downstream type checkers.
+
+### Changed
+
+- CI uses the current major versions of `actions/checkout` and
+  `actions/setup-python`.
+- Lint and format checks include the `examples/` directory.
 
 ## [1.0.0] - 2026-12-07
 

@@ -6,7 +6,7 @@ type: software
 license: MIT
 repository-code: https://github.com/ajaybe-ops/kto-flywheel
 url: https://github.com/ajaybe-ops/kto-flywheel
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-07
 authors:
   - name: AJAY KRISHNA

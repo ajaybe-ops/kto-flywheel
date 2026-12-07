@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "kto-flywheel"
-version = "1.0.0"
+version = "1.0.1"
 description = "A from-scratch KTO alignment implementation with an iterative binary-feedback flywheel."
 readme = "README.md"
 requires-python = ">=3.10"
