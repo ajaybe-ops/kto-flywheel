@@ -19,5 +19,5 @@ keywords:
   - preference optimization
 abstract: >-
   A from-scratch implementation of Kahneman-Tversky Optimization with an
-  iterative binary-feedback flywheel. It uses no TRL trainer, no DPO/IP0
+  iterative binary-feedback flywheel. It uses no TRL trainer, no DPO/IPO
   pairwise loss, and no reward model.

@@ -170,6 +170,8 @@ Each round performs exactly one loop:
    and the best checkpoint is kept.
 8. Stop when the marginal accuracy gain is below `accuracy_gain_threshold`.
 
+![The KTO flywheel loop](docs/assets/architecture.svg)
+
 The final diagnostics always use the best accepted checkpoint, not a
 regression, and report:
 

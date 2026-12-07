@@ -53,6 +53,9 @@ kto-flywheel = "kto.cli:main"
 [tool.setuptools.packages.find]
 include = ["kto*"]
 
+[tool.setuptools.package-data]
+kto = ["py.typed"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-q"

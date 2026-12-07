@@ -11,6 +11,8 @@ semantic versioning.
 - `examples/custom_labeler.py`, a wiring template for human or LLM judges.
 - Pre-commit configuration for Ruff and basic file hygiene.
 - `CITATION.cff` metadata.
+- Architecture diagram alongside the measured accuracy chart.
+- `py.typed` marker for downstream type checkers.
 
 ## [1.0.0] - 2026-12-07
 
